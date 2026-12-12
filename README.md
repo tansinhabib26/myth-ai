@@ -8,7 +8,7 @@
 
 ## Try it
 
-- **Live demo:** _coming soon on GitHub Pages_
+- **Live demo:** https://tansinhabib26.github.io/myth-ai/
 - Works straight away in **demo mode** (a tiny offline brain, no key needed), so anyone can watch the loop run.
 - Open **Settings** and paste your own API key to switch to a real AI. Keys stay in your browser (see [Security](#security)).
 
